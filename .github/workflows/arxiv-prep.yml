@@ -27,7 +27,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6 # OBS: v6 current as of Dec 2025
+        uses: actions/checkout@v7 # OBS: v6 current as of Dec 2025
 
       # WHY: Create clean staging area for arXiv-specific files only
       - name: Create staging directory
